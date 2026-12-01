@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 node_modules
 coverage
+=======
+#node_modules
+node_modules/
+>>>>>>> 9b3882c38154b9aeb40ba35a0d862294a3579ea8
