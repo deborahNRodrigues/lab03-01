@@ -25,6 +25,6 @@ jobs:
         run: npx jest --coverage  - name: Upload coverage reports to Codecov
      uses: codecov/codecov-action@v5
      env:
-       CODECOV_TOKEN: ${{ 2936ad0d-028e-4876-9ec7-b038476ccecc }}
+       CODECOV_TOKEN: ${{2936ad0d-028e-4876-9ec7-b038476ccecc}}
 
         
